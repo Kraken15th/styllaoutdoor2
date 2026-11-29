@@ -272,38 +272,38 @@
 
             <div class="vertical-scroll grid-cols-2 md:grid-cols-4 gap-6">
                 <div class="scroll-item category-card rounded-2xl shadow-xl overflow-hidden cursor-pointer"
-                    onclick="selectCategory('1 piece', this, 1, 2650)">
+                    onclick="selectCategory('1 piece', this, 1, 2700)">
                     <div class="bg-gradient-to-br from-pink-100 to-pink-200 h-48 overflow-hidden">
                         <img src="assets/pic1.jpg" alt="pieces 1" class="w-full h-full object-cover">
                     </div>
                     <div class="p-4 bg-white">
                         <h3 class="text-xl font-bold text-gray-800 text-center mb-2" data-pieces="1">قطعة</h3>
                         <p class="text-sm text-gray-600 text-center mb-3">يحمي من المطر والرطوبة والظروف القاسية</p>
-                        <div class="price-tag text-center">2650 جنيه</div>
+                        <div class="price-tag text-center">2700 جنيه</div>
                     </div>
                 </div>
 
                 <div class="scroll-item category-card rounded-2xl shadow-xl overflow-hidden cursor-pointer"
-                    onclick="selectCategory('2 pieces', this, 2, 5000)">
+                    onclick="selectCategory('2 pieces', this, 2, 5200)">
                     <div class="bg-gradient-to-br from-green-100 to-green-200 h-48 overflow-hidden">
                         <img src="assets/pic1.jpg" alt="pieces 2" class="w-full h-full object-cover">
                     </div>
                     <div class="p-4 bg-white">
                         <h3 class="text-xl font-bold text-gray-800 text-center mb-2" data-pieces="2">قطعتين</h3>
                         <p class="text-sm text-gray-600 text-center mb-3">يحافظ على الخشب والمعدن من التلف</p>
-                        <div class="price-tag text-center">5000 جنيه</div>
+                        <div class="price-tag text-center">5200 جنيه</div>
                     </div>
                 </div>
 
                 <div class="scroll-item category-card rounded-2xl shadow-xl overflow-hidden cursor-pointer"
-                    onclick="selectCategory('3 pieces', this, 3, 7200)">
+                    onclick="selectCategory('3 pieces', this, 3, 7500)">
                     <div class="bg-gradient-to-br from-green-100 to-green-200 h-48 overflow-hidden">
                         <img src="assets/pic1.jpg" alt="pieces 3" class="w-full h-full object-cover">
                     </div>
                     <div class="p-4 bg-white">
                         <h3 class="text-xl font-bold text-gray-800 text-center mb-2" data-pieces="3">3 قطع</h3>
                         <p class="text-sm text-gray-600 text-center mb-3">يطوّل عمر أثاثك الخارجي بشكل واضح</p>
-                        <div class="price-tag text-center">7200 جنيه</div>
+                        <div class="price-tag text-center">7500 جنيه</div>
                     </div>
                 </div>
             </div>
@@ -367,8 +367,7 @@
 
 
     <div class="bg-green-100 border-2 border-green-500 rounded-xl p-6 mb-8 text-center">
-        <p class="text-green-700 font-bold text-2xl">🚚 الشحن مجاني للقاهرة والجيزة</p>
-        <p class="text-green-600 text-lg mt-2">المحافظات الأخرى: 50 جنيه رسوم شحن</p>
+        <p class="text-green-600 text-lg mt-2"> 50 جنيه رسوم شحن لجميع المحافظات</p>
     </div>
 
     <div id="totalBillSection" class="glass-effect rounded-3xl shadow-2xl p-8 mb-8">
@@ -555,10 +554,8 @@
             const productsPrice = selectedModel.price;
             const city = document.getElementById('city').value;
 
-            let shippingCost = 0;
-            if (city && city !== 'القاهرة' && city !== 'الجيزة') {
-                shippingCost = 50;
-            }
+            let shippingCost = 50;
+
 
             const totalPrice = productsPrice + shippingCost;
 
@@ -589,7 +586,7 @@
             // Calculate totals
             const numPieces = selectedModel.pieces;
             const productsPrice = selectedModel.price;
-            const shippingCost = (city !== 'القاهرة' && city !== 'الجيزة') ? 50 : 0;
+            const shippingCost = (city !== 'القاهرة' && city !== 'الجيزة') ? 50 : 50;
             const totalPrice = productsPrice + shippingCost;
 
             // Get selected model name for the message
